@@ -27,6 +27,18 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "re4qg49ycv");
   </script>
+  <style>
+    .rings-how .section-heading { margin-bottom: 1rem; }
+    .rings-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
+    .rings-step { min-width: 0; margin: 0; padding: .65rem; text-align: left; background: var(--color-surface-soft); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
+    .rings-step svg { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-sm); }
+    .rings-step figcaption { padding: .65rem .3rem .35rem; font-size: .95rem; line-height: 1.45; }
+    .rings-step figcaption strong { display: block; margin-bottom: .2rem; color: var(--color-heading); }
+    .rings-step text { font-family: system-ui, sans-serif; font-weight: 650; }
+    @media (max-width: 760px) {
+      .rings-steps { grid-template-columns: 1fr; max-width: 32rem; margin-inline: auto; }
+    }
+  </style>
 </head>
 
 <body>
@@ -34,7 +46,7 @@
   <div class="hero">
     <div class="hero-content">
       <h1>Sail Rings with Built-In Mainsheet Hanger</h1>
-      <p>Secure your sail. Keep your main sheet in order. All in one.</p>
+      <p>Keep the mainsheet out of your way.</p>
     </div>
   </div>
 
@@ -67,9 +79,9 @@
 
       <div class="product-detail-summary">
         <p class="eyebrow">Sunfish sail rigging</p>
-        <h2>Sail rings with mainsheet control built in.</h2>
-        <p class="lead">These sail rings are designed for Sunfish and similar small sailboats using 1.5-inch spars. Each ring secures the sail while adding an integrated channel that helps support and organize the mainsheet. Instead of adding a separate mainsheet hanger at the same rigging point, the two functions are combined into one simple part.</p>
-        <p>The rings are 3D printed from weather- and UV-resistant ASA and sold in 5-packs. The integrated design keeps the mainsheet elevated to reduce droop and cockpit clutter without adding another fitting to the spar. Use them at the rigging points where mainsheet management matters most.</p>
+        <h2>One ring, two jobs.</h2>
+        <p class="lead">Attach the sail and support the mainsheet close to the boom, with one fitting instead of a separate hanger.</p>
+        <p>Made for Sunfish and similar small sailboats with 1.5-inch spars. Printed in UV-resistant ASA and sold in five-packs.</p>
         <div class="hull-badge-row" aria-label="Sail Rings and Mainsheet Hanger key details">
           <span>5 pack</span>
           <span>1.5 inch spars</span>
@@ -84,24 +96,83 @@
       </div>
     </section>
 
-    <section class="content content-wide product-detail-section">
+    <section class="content content-wide product-detail-section rings-how" aria-labelledby="rings-how-title">
       <div class="section-heading">
-        <h2>Sailboat Fit</h2>
-        <p class="lead">Designed for 1.5-inch spars used on boats including Sunfish, Sailfish, Minifish, Phantom and Scorpion, plus similar small sailboats. Measure the spar at the intended ring location before ordering if its diameter is uncertain.</p>
+        <h2 id="rings-how-title">How it works</h2>
+      </div>
+      <div class="rings-steps">
+        <figure class="rings-step">
+          <svg viewBox="0 0 640 480" role="img" aria-labelledby="rings-diagram-title rings-diagram-desc">
+            <title id="rings-diagram-title">Illustration of supported and unsupported mainsheet slack</title>
+            <desc id="rings-diagram-desc">Without a hanger, the line hangs down between the boom blocks. Three hangers hold the line close to the boom, with a slight curve between supports.</desc>
+            <rect width="640" height="480" fill="#eef4f8" />
+            <g fill="#fff" stroke="#d7e3ea" stroke-width="2">
+              <rect x="18" y="18" width="604" height="210" rx="18" />
+              <rect x="18" y="244" width="604" height="218" rx="18" />
+            </g>
+            <g fill="#16354b" font-size="30">
+              <text x="44" y="66">No hanger in this span</text>
+              <text x="44" y="295">Held close to the boom</text>
+            </g>
+            <g fill="#d7e3ea">
+              <rect x="70" y="103" width="500" height="18" rx="9" />
+              <rect x="70" y="347" width="500" height="18" rx="9" />
+            </g>
+            <g fill="none" stroke-linecap="round">
+              <path d="M70 121v15m500-15v15M70 365v17m500-17v17" stroke="#455b69" stroke-width="4" />
+              <path d="M70 136 Q320 276 570 136" stroke="#005f8b" stroke-width="6" />
+              <path d="M70 382 q62.5 13 125 0 q62.5 13 125 0 q62.5 13 125 0 q62.5 13 125 0" stroke="#005f8b" stroke-width="6" />
+            </g>
+            <g fill="none" stroke="#cc6200" stroke-width="4">
+              <rect x="185" y="344" width="20" height="51" rx="5" />
+              <rect x="310" y="344" width="20" height="51" rx="5" />
+              <rect x="435" y="344" width="20" height="51" rx="5" />
+            </g>
+            <g fill="#16354b">
+              <circle cx="70" cy="136" r="6" /><circle cx="570" cy="136" r="6" />
+              <circle cx="70" cy="382" r="6" /><circle cx="570" cy="382" r="6" />
+            </g>
+          </svg>
+          <figcaption><strong>1. Keep the line out of your way</strong>Loose mainsheet can hang where you move under the boom. The hangers support that span. Illustration only.</figcaption>
+        </figure>
+        <figure class="rings-step">
+          <svg viewBox="0 0 640 480" role="img" aria-labelledby="rings-wide-title rings-wide-desc">
+            <title id="rings-wide-title">Mainsheet routing on a rigged Sunfish</title>
+            <desc id="rings-wide-desc">The red and black mainsheet runs just beneath the boom above the cockpit.</desc>
+            <image href="images/rings_hanger_combo_2.jpg" x="0" y="-45" width="640" height="608" />
+          <g aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M158 286 V256 L144 214" stroke="#16354b" stroke-width="7" />
+            <path d="M158 286 V256 L144 214" stroke="#fff" stroke-width="4" />
+          </g>
+            <circle cx="144" cy="214" r="5" fill="#ff7b00" stroke="#16354b" stroke-width="2" />
+            <rect x="70" y="283" width="176" height="48" rx="9" fill="#16354b" />
+            <text x="158" y="315" text-anchor="middle" fill="#fff" font-size="25">Mainsheet</text>
+          </svg>
+          <figcaption><strong>2. See it on a Sunfish</strong>The mainsheet runs just below the boom between the two blocks.</figcaption>
+        </figure>
+        <figure class="rings-step">
+          <svg viewBox="0 0 640 480" role="img" aria-labelledby="rings-detail-title rings-detail-desc">
+            <title id="rings-detail-title">Close-up of the white sail ring and mainsheet hanger</title>
+            <desc id="rings-detail-desc">The upper part of the fitting attaches the sail. The lower hook supports the red and black mainsheet.</desc>
+            <image href="images/rings_hanger_combo_4.jpg" x="0" y="-56" width="640" height="640" />
+          <g aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M215 91 H260 L304 118 M406 406 H371 L328 376" stroke="#16354b" stroke-width="7" />
+            <path d="M215 91 H260 L304 118 M406 406 H371 L328 376" stroke="#fff" stroke-width="4" />
+          </g>
+            <g fill="#ff7b00" stroke="#16354b" stroke-width="2"><circle cx="304" cy="118" r="8" /><circle cx="328" cy="376" r="8" /></g>
+            <g fill="#16354b"><rect x="29" y="67" width="187" height="48" rx="9" /><rect x="405" y="382" width="212" height="48" rx="9" /></g>
+            <g fill="#fff" font-size="24" text-anchor="middle"><text x="122.5" y="99">Attaches sail</text><text x="511" y="414">Supports the line</text></g>
+          </svg>
+          <figcaption><strong>3. One ring, two jobs</strong>The same fitting attaches the sail and supports the mainsheet.</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="content content-wide product-detail-section">
       <div class="product-detail-split">
         <article class="product-detail-copy">
-          <h2>Key Features</h2>
-          <ul class="product-detail-list">
-            <li><b>Tack with confidence:</b> Keeps the mainsheet elevated and clear so it is less likely to catch during maneuvers.</li>
-            <li><b>Dual-purpose design:</b> One part secures your sail while keeping the mainsheet organized and tangle-free.</li>
-            <li><b>Built for 1.5&quot; spars:</b> Precision fit for Sunfish, Sailfish, Minifish, Phantom, Scorpion, and similar small sailboats.</li>
-            <li><b>Marine-grade material:</b> 3D-printed from UV and weather-resistant ASA plastic.</li>
-            <li><b>Sold as a 5 pack:</b> Enough for key rigging points where mainsheet management matters most.</li>
-          </ul>
+          <h2>Sailboat Fit</h2>
+          <p>Designed for 1.5-inch spars used on boats including Sunfish, Sailfish, Minifish, Phantom and Scorpion, plus similar small sailboats. Measure the spar at the intended ring location before ordering if its diameter is uncertain.</p>
         </article>
 
         <aside class="product-purchase-panel" id="purchase">
@@ -147,7 +218,7 @@
 
       <details>
         <summary>Why is the mainsheet hanger integrated into the sail ring?</summary>
-        <p>Combining the two functions creates a mainsheet-support point without adding a separate hanger at the same location. The channel helps keep the sheet elevated, organized and less likely to catch during maneuvers while the ring continues to secure the sail.</p>
+        <p>Combining the two functions creates a mainsheet-support point without adding a separate hanger at the same location. The hanger holds the sheet close to the boom while the ring continues to secure the sail.</p>
       </details>
 
       <p class="support-contact-note">Transporting a Sunfish rig? See the <a href="spar-mount.html">Spar Mount storage and transport system in development</a>.</p>

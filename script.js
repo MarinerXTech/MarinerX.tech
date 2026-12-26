@@ -7,8 +7,8 @@ function getCurrentPageName() {
 // Vacation shipping notice toggle.
 // Set enabled to false when normal shipping resumes, then update shipDateLabel for future trips.
 const VACATION_NOTICE = {
-  enabled: false, // Change back to true and update the shipping dates for a future trip.
-  shipDateLabel: 'Monday, August 24, 2026'
+  enabled: true, // Change back to true and update the shipping dates for a future trip.
+  shipDateLabel: 'Monday, January 4, 2027'
 };
 
 function hasVacationNotice() {
